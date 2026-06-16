@@ -1,5 +1,8 @@
-# Learing Git
+# Student Management System
 
-I am learing Git and GitHub
+Features:
 
-This is my first repository
+- Add Student
+- View Student
+- Delete Student
+- save Data
