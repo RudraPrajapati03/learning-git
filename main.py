@@ -49,6 +49,7 @@ def delete_stu():
             removed=students.pop(index)
             save_stu(students)
             print(f"{removed['name']} deleted successdully!!!")
+            print("Thank Youu")
         else:
             print("Invalid Student Number!!!!")
 
